@@ -1,0 +1,386 @@
+{
+  "couper" : {
+    "conjugaison": ["cut", "cut", "cut"],
+    "poids": 1
+  },
+  "blesser" : {
+    "conjugaison": ["hurt", "hurt", "hurt"],
+    "poids": 1
+  },
+  "permettre, louer" : {
+    "conjugaison": ["let", "let", "let"],
+    "poids": 1
+  },
+  "mettre, poser" : {
+    "conjugaison": ["put", "put", "put"],
+    "poids": 1
+  },
+  "lire" : {
+    "conjugaison": ["read", "read", "read"],
+    "poids": 1
+  },
+  "fixer" : {
+    "conjugaison": ["set", "set", "set"],
+    "poids": 1
+  },
+  "fermer" : {
+    "conjugaison": ["shut", "shut", "shut"],
+    "poids": 1
+  },
+  "courber / se courber" : {
+    "conjugaison": ["bend", "bent", "bent"],
+    "poids": 1
+  },
+  "apporter" : {
+    "conjugaison": ["bring", "brought", "brought"],
+    "poids": 1
+  },
+  "construire" : {
+    "conjugaison": ["build", "built", "built"],
+    "poids": 1
+  },
+  "brûler" : {
+    "conjugaison": ["burn", "burnt", "burnt"],
+    "poids": 1
+  },
+  "acheter" : {
+    "conjugaison": ["buy", "bought", "bought"],
+    "poids": 1
+  },
+  "attrapper" : {
+    "conjugaison": ["catch", "caught", "caught"],
+    "poids": 1
+  },
+  "rêver" : {
+    "conjugaison": ["dream", "dreamt", "dreamt"],
+    "poids": 1
+  },
+  "sentir / se sentir" : {
+    "conjugaison": ["feel", "felt", "felt"],
+    "poids": 1
+  },
+  "se battre, combattre" : {
+    "conjugaison": ["fight", "fought", "fought"],
+    "poids": 1
+  },
+  "trouver" : {
+    "conjugaison": ["find", "found", "found"],
+    "poids": 1
+  },
+  "obtenir" : {
+    "conjugaison": ["get", "got", "got"],
+    "poids": 1
+  },
+  "avoir" : {
+    "conjugaison": ["have", "had", "had"],
+    "poids": 1
+  },
+  "entendre" : {
+    "conjugaison": ["hear", "heard", "heard"],
+    "poids": 1
+  },
+  "tenir" : {
+    "conjugaison": ["hold", "held", "held"],
+    "poids": 1
+  },
+  "garder" : {
+    "conjugaison": ["keep", "kept", "kept"],
+    "poids": 1
+  },
+  "mener, guider" : {
+    "conjugaison": ["lead", "led", "led"],
+    "poids": 1
+  },
+  "apprendre" : {
+    "conjugaison": ["learn", "learnt", "learnt"],
+    "poids": 1
+  },
+  "laisser, quitter" : {
+    "conjugaison": ["leave", "left", "left"],
+    "poids": 1
+  },
+  "prêter" : {
+    "conjugaison": ["lend", "lent", "lent"],
+    "poids": 1
+  },
+  "allumer" : {
+    "conjugaison": ["light", "lit", "lit"],
+    "poids": 1
+  },
+  "perdre" : {
+    "conjugaison": ["lose", "lost", "lost"],
+    "poids": 1
+  },
+  "créer, fabriquer" : {
+    "conjugaison": ["make", "made", "made"],
+    "poids": 1
+  },
+  "signifier, vouloir dire" : {
+    "conjugaison": ["mean", "meant", "meant"],
+    "poids": 1
+  },
+  "se rencontrer / rencontrer" : {
+    "conjugaison": ["meet", "met", "met"],
+    "poids": 1
+  },
+  "payer" : {
+    "conjugaison": ["pay", "paid", "paid"],
+    "poids": 1
+  },
+  "dire" : {
+    "conjugaison": ["say", "said", "said"],
+    "poids": 1
+  },
+  "vendre" : {
+    "conjugaison": ["sell", "sold", "sold"],
+    "poids": 1
+  },
+  "envoyer" : {
+    "conjugaison": ["send", "sent", "sent"],
+    "poids": 1
+  },
+  "tirer" : {
+    "conjugaison": ["shoot", "shot", "shot"],
+    "poids": 1
+  },
+  "être assis" : {
+    "conjugaison": ["sit", "sat", "sat"],
+    "poids": 1
+  },
+  "dormir" : {
+    "conjugaison": ["sleep", "slept", "slept"],
+    "poids": 1
+  },
+  "sentir (odorat)" : {
+    "conjugaison": ["smell", "smelt", "smelt"],
+    "poids": 1
+  },
+  "dépenser" : {
+    "conjugaison": ["spend", "spent", "spent"],
+    "poids": 1
+  },
+  "être debout" : {
+    "conjugaison": ["stand", "stood", "stood"],
+    "poids": 1
+  },
+  "coller" : {
+    "conjugaison": ["stick", "stuck", "stuck"],
+    "poids": 1
+  },
+  "frapper" : {
+    "conjugaison": ["strike", "struck", "struck"],
+    "poids": 1
+  },
+  "enseigner" : {
+    "conjugaison": ["teach", "taught", "taught"],
+    "poids": 1
+  },
+  "dire, raconter" : {
+    "conjugaison": ["tell", "told", "told"],
+    "poids": 1
+  },
+  "penser" : {
+    "conjugaison": ["think", "thought", "thought"],
+    "poids": 1
+  },
+  "comprendre" : {
+    "conjugaison": ["understand", "understood", "understood"],
+    "poids": 1
+  },
+  "gagner" : {
+    "conjugaison": ["win", "won", "won"],
+    "poids": 1
+  },
+  "battre" : {
+    "conjugaison": ["beat", "beat", "beaten"],
+    "poids": 1
+  },
+  "devenir" : {
+    "conjugaison": ["become", "became", "become"],
+    "poids": 1
+  },
+  "venir" : {
+    "conjugaison": ["come", "came", "come"],
+    "poids": 1
+  },
+  "courir" : {
+    "conjugaison": ["run", "ran", "run"],
+    "poids": 1
+  },
+  "réveiller / se réveiller" : {
+    "conjugaison": ["awake", "awoke", "awoken"],
+    "poids": 1
+  },
+  "être" : {
+    "conjugaison": ["be", "was", "been"],
+    "poids": 1
+  },
+  "supporter" : {
+    "conjugaison": ["bear", "bore", "borne"],
+    "poids": 1
+  },
+  "commencer" : {
+    "conjugaison": ["begin", "began", "begun"],
+    "poids": 1
+  },
+  "mordre" : {
+    "conjugaison": ["bite", "bit", "bitten"],
+    "poids": 1
+  },
+  "souffler" : {
+    "conjugaison": ["blow", "blew", "blown"],
+    "poids": 1
+  },
+  "casser" : {
+    "conjugaison": ["break", "broke", "broken"],
+    "poids": 1
+  },
+  "choisir" : {
+    "conjugaison": ["choose", "chose", "chosen"],
+    "poids": 1
+  },
+  "faire" : {
+    "conjugaison": ["do", "did", "down"],
+    "poids": 1
+  },
+  "dessiner" : {
+    "conjugaison": ["draw", "drew", "drawn"],
+    "poids": 1
+  },
+  "boire" : {
+    "conjugaison": ["drink", "drank", "drunk"],
+    "poids": 1
+  },
+  "conduire" : {
+    "conjugaison": ["drive", "drove", "driven"],
+    "poids": 1
+  },
+  "manger" : {
+    "conjugaison": ["eat", "ate", "eaten"],
+    "poids": 1
+  },
+  "tomber" : {
+    "conjugaison": ["fall", "fell", "fallen"],
+    "poids": 1
+  },
+  "voler" : {
+    "conjugaison": ["fly", "flew", "flown"],
+    "poids": 1
+  },
+  "interdire" : {
+    "conjugaison": ["forbid", "forbade", "forbidden"],
+    "poids": 1
+  },
+  "prévoir" : {
+    "conjugaison": ["foresee", "foresaw", "foreseen"],
+    "poids": 1
+  },
+  "oublier" : {
+    "conjugaison": ["forget", "forgot", "forgotten"],
+    "poids": 1
+  },
+  "pardonner" : {
+    "conjugaison": ["forgive", "forgave", "forgiven"],
+    "poids": 1
+  },
+  "geler" : {
+    "conjugaison": ["freeze", "froze", "frozen"],
+    "poids": 1
+  },
+  "donner" : {
+    "conjugaison": ["give", "gave", "given"],
+    "poids": 1
+  },
+  "aller" : {
+    "conjugaison": ["go", "went", "gone"],
+    "poids": 1
+  },
+  "grandir, faire pousser" : {
+    "conjugaison": ["grow", "grew", "grown"],
+    "poids": 1
+  },
+  "cacher / se cacher" : {
+    "conjugaison": ["hide", "hid", "hidden"],
+    "poids": 1
+  },
+  "savoir, connaître" : {
+    "conjugaison": ["know", "knew", "known"],
+    "poids": 1
+  },
+  "être étendu (en vrai ça veut juste dire mentir elle a craqué la prof)" : {
+    "conjugaison": ["lie", "lay", "lain"],
+    "poids": 1
+  },
+  "chevaucher / piloter" : {
+    "conjugaison": ["ride", "rode", "ridden"],
+    "poids": 1
+  },
+  "sonner" : {
+    "conjugaison": ["ring", "rang", "rung"],
+    "poids": 1
+  },
+  "s'élever, se lever" : {
+    "conjugaison": ["rise", "rose", "risen"],
+    "poids": 1
+  },
+  "voir" : {
+    "conjugaison": ["see", "saw", "seen"],
+    "poids": 1
+  },
+  "secouer" : {
+    "conjugaison": ["shake", "shook", "shaken"],
+    "poids": 1
+  },
+  "montrer" : {
+    "conjugaison": ["show", "showed", "shown"],
+    "poids": 1
+  },
+  "chanter" : {
+    "conjugaison": ["sing", "sang", "sung"],
+    "poids": 1
+  },
+  "parler" : {
+    "conjugaison": ["speak", "spoke", "spoken"],
+    "poids": 1
+  },
+  "voler, dérober" : {
+    "conjugaison": ["steal", "stole", "stolen"],
+    "poids": 1
+  },
+  "jurer" : {
+    "conjugaison": ["swear", "swore", "sworn"],
+    "poids": 1
+  },
+  "nager" : {
+    "conjugaison": ["swim", "swam", "swum"],
+    "poids": 1
+  },
+  "prendre" : {
+    "conjugaison": ["take", "took", ""],
+    "poids": 1
+  },
+  "déchirer" : {
+    "conjugaison": ["tear", "tore", "torn"],
+    "poids": 1
+  },
+  "jeter" : {
+    "conjugaison": ["throw", "threw", "thrown"],
+    "poids": 1
+  },
+  "subir" : {
+    "conjugaison": ["undergo", "underwent", "undergone"],
+    "poids": 1
+  },
+  "se lever" : {
+    "conjugaison": ["wake up", "woke up", "woken up"],
+    "poids": 1
+  },
+  "porter (vêtements)" : {
+    "conjugaison": ["wear", "wore", "worn"],
+    "poids": 1
+  },
+  "écrire" : {
+    "conjugaison": ["write", "wrote", "written"],
+    "poids": 1
+  }
+}
